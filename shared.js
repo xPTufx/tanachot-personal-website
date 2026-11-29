@@ -59,23 +59,23 @@ const projects = [
         title: "Thailand's Imports and Exports of Fishery Products",
         category: "Data Analysis",
         year: "2026",
-        summary: "According to the data, Thailand has firmly maintained its position as a trade surplus economy.",
+        summary: "Based on the data, Thailand has firmly maintained its position as a trade surplus economy.",
         problem: "How does Thailand structure its strategy for the international trade of fishery products?",
         role: "Data Analyst (Solo Project)",
         result: "Thailand runs a trade deficit with resource-rich regions such as the Pacific island nations and its immediate neighbors to secure raw materials for production, while maintaining a trade surplus with nations possessing high purchasing power including the United States, Japan, and countries in the Middle East.",
         tools: ["Python", "NumPy", "Pandas", "Matplotlib"],
         image: "images/Thailand's_Fishery_Products.jpg",
-        imageAlt: "Thailand's Fisheries Products",
+        imageAlt: "Thailand's Fishery Products",
         links: [
             { label: "Data Source", url: "https://www.thackle.or.th/th/dataset/93" },
-            { label: "Google Colab", url: "https://colab.research.google.com/drive/1wMkF8ZyIqC2qu14bOYaAtTkkVaQJoAyS?usp=sharing" }
+            { label: "GitHub Repository", url: "https://github.com/xPTufx/thailand-fishery-trade" }
         ]
     },
     {
         title: "Storm Express: Delivery Time Prediction Challenge",
         category: "Machine Learning",
         year: "2025",
-        summary: "It was a team-based Kaggle competition and the metric used to evaluate the model was Mean Absolute Error (MAE).",
+        summary: "A team-based Kaggle competition. The metric used to evaluate the model was Mean Absolute Error (MAE).",
         problem: "The Storm Express aims to predict delivery times as accurately as possible, based on historical data for each package such as distance, weight, and destination.",
         role: "Machine Learning Engineer (Selecting algorithms, tuning hyperparameters, validating models)",
         result: 'Our machine learning model ranked 7th place out of 88 teams. The model was developed under the team name "027-Apple Intelligence"',
